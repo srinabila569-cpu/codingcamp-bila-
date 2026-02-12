@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Sri Nabila</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --primary-pink: #ff4d94;
+            --soft-pink: #fff0f5;
+            --dark-pink: #c71585;
+            --glass: rgba(255, 255, 255, 0.8);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fffafb;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Custom */
+        .navbar {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 77, 148, 0.1);
+        }
+        .nav-link {
+            font-weight: 600;
+            color: #555 !important;
+            transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: var(--primary-pink) !important;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 0 80px;
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 100%);
+            border-bottom-right-radius: 100px;
+        }
+        .hero-image img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            border: 8px solid white;
+            box-shadow: 0 20px 40px rgba(255, 77, 148, 0.2);
+        }
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--primary-pink);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .hero-text h2 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .hero-text h2 span {
+            color: var(--primary-pink);
+        }
+
+        /* Section Styling */
+        section { padding: 80px 0; }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: "";
+            width: 50%;
+            height: 4px;
+            background: var(--primary-pink);
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        /* Software Circles */
+        .circle {
+            width: 60px;
+            height: 60px;
+            background: palevioletred;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            font-size: 1.5rem;
+            color: var(--primary-pink);
+            transition: 0.3s;
+        }
+        .circle:hover {
+            transform: translateY(-5px);
+            background: var(--primary-pink);
+            color: white;
+        }
+
+        /* Project Cards */
+        .project-card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .project-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 35px rgba(255, 77, 148, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding-top: 60px;
+        }
+        .footer-bottom {
+            background: #111;
+            padding: 20px 0;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-dark" href="#">SN<span style="color: var(--primary-pink);">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang Saya</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Project</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-danger ms-lg-3 px-4 rounded-pill" href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center flex-column-reverse flex-md-row">
+                <div class="col-md-7 hero-text mt-5 mt-md-0">
+                    <h1>Portofolio</h1>
+                    <h2><span>Sri</span> Nabila</h2>
+                    <p class="lead text-secondary mb-4">Freelance Web Developer & UI Designer</p>
+                    <button class="btn btn-primary btn-lg rounded-pill px-5 shadow" style="background: var(--primary-pink); border: none;">Mulai Kerjasama</button>
+                </div>
+                <div class="col-md-5 text-center hero-image">
+                    <img src="" alt="Sri Nabila" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-software">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-7">
+                    <h3 class="section-title">Tentang Saya</h3>
+                    <p class="mt-3 lh-lg text-secondary">
+                        Saya adalah seorang profesional di bidang <strong>Web Development</strong> dengan pengalaman lebih dari 6 bulan itupun pkl hehe. Memiliki keahlian utama dalam HTML, CSS, JavaScript, dan UI/UX. Saya berkomitmen menghadirkan solusi kreatif dan efisien di setiap proyek guna meningkatkan performa bisnis klien.
+                    </p>
+                </div>
+                <div class="col-md-5">
+                    <h3 class="section-title text-md-end d-block">Software</h3>
+                    <div class="d-flex gap-3 justify-content-md-end mt-4">
+                        <div class="circle" title="Visual Studio Code"><i class="bi bi-code-slash"></i></div>
+                        <div class="circle" title="Figma"><i class="bi bi-figma"></i></div>
+                        <div class="circle" title="GitHub"><i class="bi bi-github"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h3 class="section-title">Project Saya</h3>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card project-card">
+                        <img src="img/avatar.png" alt="Avatar" class="card-img-top" alt="Project">
+                        <div class="card-body">
+                            <p class="text-pink small fw-bold mb-1" style="color: var(--primary-pink);">Web Design</p>
+                            <h5 class="card-title fw-bold">E-Commerce Platform</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card project-card">
+                        <img src="https://via.placeholder.com/400x300" class="card-img-top" alt="Project">
+                        <div class="card-body">
+                            <p class="small fw-bold mb-1" style="color: var(--primary-pink);">Development</p>
+                            <h5 class="card-title fw-bold">Management System</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card project-card">
+                        <img src="https://via.placeholder.com/400x300" class="card-img-top" alt="Project">
+                        <div class="card-body">
+                            <p class="small fw-bold mb-1" style="color: var(--primary-pink);">UI/UX</p>
+                            <h5 class="card-title fw-bold">Mobile App UI</h5>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h3 class="fw-bold mb-4">Sosial Media</h3>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="circle text-decoration-none"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="circle text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="circle text-decoration-none"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="fw-bold mb-4">Kontak</h3>
+                    <p class="mb-2"><i class="bi bi-whatsapp me-2 text-danger"></i> 0823 xxxx xxxx</p>
+                    <p class="mb-2"><i class="bi bi-envelope me-2 text-danger"></i> overtime.std@gmail.com</p>
+                    <p class="mb-2"><i class="bi bi-geo-alt me-2 text-danger"></i> TANJUNGBALAI, Indonesia</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <div class="container">
+                Copyright © 2026 - Coding Camp Universitas Royal
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
